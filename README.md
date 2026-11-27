@@ -12,10 +12,11 @@ I build modern **web, mobile, and backend applications** with a focus on clean a
 
 - ⚙️ Building full-stack applications using **React, Next.js, Node.js, Express.js, and NestJS**
 - 🗄 Designing and working with databases like **MongoDB, PostgreSQL, and Redis**
-- ☁️ Deploying and managing applications using **Docker, Kubernetes, and AWS**
-- 📱 Interested in both **web and mobile development** including **React Native**
-- 🚀 Always learning new technologies and improving system design skills
-
+- 🚀 Deploying applications using Vercel and Render, with hands-on experience in Docker, Kubernetes, and CI/CD
+- ☁️ Currently expanding my knowledge of AWS and cloud infrastructure
+- 📱 Interested in both **web and mobile development**, including **React Native**
+- 🧠 Continuously improving my skills in DSA, system design, and scalable application architecture
+  
 ## 📫 Contact
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ritikk6990@gmail.com)
