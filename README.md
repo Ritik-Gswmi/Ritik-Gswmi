@@ -11,8 +11,9 @@ I build modern **web, mobile, and backend applications** with a focus on clean a
 ## 👨‍💻 About Me
 
 - ⚙️ Building full-stack applications using **React, Next.js, Node.js, Express.js, and NestJS**
-- 🗄️ Designing and Working with MongoDB Atlas, Supabase, PostgreSQL, and Redis Cloud
-- 🚀 Deploying applications with Vercel and Render; hands-on with Docker, Kubernetes, and CI/CD
+- 🗄️ Designing and working with MongoDB Atlas, Supabase, PostgreSQL, and Redis Cloud
+- 🚀 Deploying applications with Vercel and Render
+- 🐳 Hands-on experience with Docker, Kubernetes, and CI/CD
 - ☁️ Currently expanding my knowledge of AWS and cloud infrastructure
 - 📱 Interested in both **web and mobile development**, including **React Native**
 - 🧠 Improving my skills in DSA, system design, and scalable architecture
